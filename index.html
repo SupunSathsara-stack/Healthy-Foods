@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PRIMEGAIN — High-Protein Meat &amp; Egg Meal Prep | No Rice. No Bread.</title>
+  <meta name="description" content="Zero rice, zero bread. Gourmet high-protein meat, fish, and free-range egg meals crafted daily for lean muscle gain, fat loss, and clean energy." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Top Announcement Strip -->
+  <div class="announcement-bar">
+    <div class="container announcement-inner">
+      <span><strong>NO RICE. NO BREAD. 100% REAL PROTEIN.</strong> Fresh morning cook &amp; chilled delivery across Colombo.</span>
+      <span class="announcement-badge">FREE DELIVERY OVER RS. 5,500</span>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="PRIMEGAIN Home">
+        <span class="brand-mark">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 2L20 6.5V17.5L12 22L4 17.5V6.5L12 2Z" stroke="currentColor" stroke-width="2" />
+            <path d="M12 6.5L16.2 9V15L12 17.5L7.8 15V9L12 6.5Z" fill="currentColor" />
+          </svg>
+        </span>
+        <span class="brand-text">PRIME<span>GAIN</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#menu">Protein Menu</a>
+        <a href="#difference">Why Zero Carb</a>
+        <a href="#calculator">Macro Calc</a>
+        <a href="#plans">Meal Plans</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="cart-btn" id="cartToggleBtn" type="button" aria-label="Open order bag">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-label">Bag</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <a href="#menu" class="btn btn-primary btn-sm nav-order-cta">Order Now</a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="top">
+    <div class="hero-media">
+      <img src="assets/hero-feast.jpg" alt="Seared ribeye steak, herb-grilled chicken breast, soft-boiled jammy eggs, avocado, and charred broccolini on dark slate" class="hero-img" />
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="container hero-content">
+      <div class="hero-eyebrow">
+        <span class="pulse-dot"></span>
+        <span>Fresh Daily Protein Kitchen &bull; Zero Rice &bull; Zero Bread</span>
+      </div>
+
+      <h1 class="hero-title">
+        REAL MEAT.<br />
+        REAL EGGS.<br />
+        <span class="text-amber">PURE GAINS.</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        Forget heavy bath and paan crashes. Every chef-seared box is built with grass-fed beef,
+        herb-grilled chicken, wild salmon, and free-range jammy eggs &mdash; macro-tracked to fuel
+        lean muscle and razor-sharp daily energy.
+      </p>
+
+      <div class="hero-cta-row">
+        <a href="#menu" class="btn btn-primary btn-lg">
+          Explore Protein Menu
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+        <a href="#calculator" class="btn btn-outline-light btn-lg">Calculate My Protein</a>
+      </div>
+
+      <div class="hero-metrics">
+        <div class="hero-metric">
+          <span class="metric-value mono">46&ndash;74g</span>
+          <span class="metric-label">Protein per box</span>
+        </div>
+        <div class="metric-divider"></div>
+        <div class="hero-metric">
+          <span class="metric-value mono">0g</span>
+          <span class="metric-label">Rice, bread &amp; sugar</span>
+        </div>
+        <div class="metric-divider"></div>
+        <div class="hero-metric">
+          <span class="metric-value mono">&lt;6g</span>
+          <span class="metric-label">Clean net carbs</span>
+        </div>
+        <div class="metric-divider"></div>
+        <div class="hero-metric">
+          <span class="metric-value mono">4.9&#9733;</span>
+          <span class="metric-label">1,200+ active athletes</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-cue" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Marquee Ticker -->
+  <div class="marquee-wrap" aria-hidden="true">
+    <div class="marquee-track">
+      <span>GRASS-FED BEEF</span><span class="dot">&bull;</span>
+      <span>FREE-RANGE EGGS</span><span class="dot">&bull;</span>
+      <span>HERB-GRILLED CHICKEN</span><span class="dot">&bull;</span>
+      <span>ZERO RICE</span><span class="dot">&bull;</span>
+      <span>ZERO BREAD</span><span class="dot">&bull;</span>
+      <span>WILD SALMON</span><span class="dot">&bull;</span>
+      <span>PEPPER LAMB CHOPS</span><span class="dot">&bull;</span>
+      <span>MACRO TRACKED</span><span class="dot">&bull;</span>
+      <span>GRASS-FED BEEF</span><span class="dot">&bull;</span>
+      <span>FREE-RANGE EGGS</span><span class="dot">&bull;</span>
+      <span>HERB-GRILLED CHICKEN</span><span class="dot">&bull;</span>
+      <span>ZERO RICE</span><span class="dot">&bull;</span>
+      <span>ZERO BREAD</span><span class="dot">&bull;</span>
+      <span>WILD SALMON</span><span class="dot">&bull;</span>
+      <span>PEPPER LAMB CHOPS</span><span class="dot">&bull;</span>
+      <span>MACRO TRACKED</span><span class="dot">&bull;</span>
+    </div>
+  </div>
+
+  <!-- Signature Protein Menu -->
+  <section class="section section-light" id="menu">
+    <div class="container">
+      <div class="section-header split">
+        <div>
+          <span class="section-tag">Signature Menu</span>
+          <h2 class="section-title">BUILT FOR PROTEIN.<br />ZERO FILLER CARBS.</h2>
+        </div>
+        <p class="section-desc">
+          Cooked fresh every morning in extra-virgin olive oil and cultured grass-fed butter.
+          Click any plate to inspect full ingredients and exact macro ratios.
+        </p>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="filter-bar" role="tablist" aria-label="Filter meals by goal or protein">
+        <button class="filter-pill active" data-filter="all" role="tab" aria-selected="true">All Meals (6)</button>
+        <button class="filter-pill" data-filter="muscle" role="tab" aria-selected="false">Muscle Gain</button>
+        <button class="filter-pill" data-filter="lean" role="tab" aria-selected="false">Lean Cut</button>
+        <button class="filter-pill" data-filter="eggs" role="tab" aria-selected="false">Egg Power</button>
+        <button class="filter-pill" data-filter="beef" role="tab" aria-selected="false">Beef &amp; Lamb</button>
+      </div>
+
+      <!-- Dish Grid (populated by JS) -->
+      <div class="menu-grid" id="menuGrid"></div>
+    </div>
+  </section>
+
+  <!-- The Zero-Carb Difference -->
+  <section class="section section-dark" id="difference">
+    <div class="container difference-grid">
+      <div class="difference-media reveal">
+        <div class="media-frame">
+          <img src="assets/ingredients-board.jpg" alt="Fresh grass-fed ribeye steak, free-range brown eggs, lean chicken breasts, ripe avocados, broccoli, rosemary, and olive oil on dark slate" loading="lazy" />
+          <div class="floating-stat-card">
+            <span class="floating-label">Protein Density</span>
+            <span class="floating-value mono">3.8&times;</span>
+            <span class="floating-sub">More bioavailable protein than a standard rice &amp; curry pack.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="difference-body reveal">
+        <span class="section-tag amber">Why No Bath. No Paan.</span>
+        <h2 class="section-title light">HEAVY CARBS<br />SLOW YOU DOWN.</h2>
+        <p class="section-desc light">
+          Traditional plates pack 75% cheap white starch and barely enough protein to recover from a workout.
+          We flipped the plate: dense animal protein, golden egg yolks, healthy fats, and fibrous green veg.
+        </p>
+
+        <div class="compare-table">
+          <div class="compare-row compare-head">
+            <span>Metric (per meal)</span>
+            <span class="muted">Typical Rice/Bread</span>
+            <span class="highlight">PRIMEGAIN Box</span>
+          </div>
+          <div class="compare-row">
+            <span>Complete Protein</span>
+            <span class="bad mono">14g &ndash; 19g</span>
+            <span class="good mono">46g &ndash; 74g</span>
+          </div>
+          <div class="compare-row">
+            <span>Refined Carbs / Starch</span>
+            <span class="bad mono">78g &ndash; 110g</span>
+            <span class="good mono">0g</span>
+          </div>
+          <div class="compare-row">
+            <span>Cooking Fats</span>
+            <span class="bad">Refined Palm Oil</span>
+            <span class="good">Olive Oil &amp; Butter</span>
+          </div>
+          <div class="compare-row">
+            <span>2PM Energy Crash</span>
+            <span class="bad">Heavy &amp; Sleepy</span>
+            <span class="good">Steady &amp; Focused</span>
+          </div>
+          <div class="compare-row">
+            <span>Macro Transparency</span>
+            <span class="bad">Guesswork</span>
+            <span class="good">Weighed to the Gram</span>
+          </div>
+        </div>
+
+        <div class="difference-badges">
+          <div class="trust-pill">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>Halāl-Certified Meats</span>
+          </div>
+          <div class="trust-pill">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>No Seed Oils or MSG</span>
+          </div>
+          <div class="trust-pill">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>BPA-Free Heat-Safe Trays</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Macro Calculator -->
+  <section class="section section-stone" id="calculator">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-tag">Smart Macro Tool</span>
+        <h2 class="section-title">FIND YOUR DAILY<br />PROTEIN TARGET.</h2>
+        <p class="section-desc">
+          Dial in your body weight, training goal, and daily meal count. We will calculate your exact protein goal
+          and pair you with the ideal zero-carb box combo.
+        </p>
+      </div>
+
+      <div class="calc-card reveal">
+        <div class="calc-inputs">
+          <div class="calc-group">
+            <label class="calc-label">1. What is your primary goal?</label>
+            <div class="segmented" id="goalSelector">
+              <button type="button" class="seg-btn" data-goal="cut">Lean Cut</button>
+              <button type="button" class="seg-btn active" data-goal="gain">Muscle Gain</button>
+              <button type="button" class="seg-btn" data-goal="maintain">Maintain &amp; Energy</button>
+            </div>
+          </div>
+
+          <div class="calc-group">
+            <div class="calc-label-row">
+              <label class="calc-label" for="weightRange">2. Your Body Weight</label>
+              <span class="calc-readout mono"><span id="weightValue">72</span> kg</span>
+            </div>
+            <input type="range" id="weightRange" min="45" max="130" value="72" class="slider" />
+            <div class="slider-ticks mono"><span>45 kg</span><span>85 kg</span><span>130 kg</span></div>
+          </div>
+
+          <div class="calc-group">
+            <div class="calc-label-row">
+              <label class="calc-label" for="mealsRange">3. PRIMEGAIN Meals / Day</label>
+              <span class="calc-readout mono"><span id="mealsValue">2</span> meals</span>
+            </div>
+            <input type="range" id="mealsRange" min="1" max="4" value="2" step="1" class="slider" />
+            <div class="slider-ticks mono"><span>1 meal</span><span>2 meals</span><span>3 meals</span><span>4 meals</span></div>
+          </div>
+        </div>
+
+        <div class="calc-results">
+          <div class="calc-result-top">
+            <span class="result-eyebrow">Recommended Daily Protein</span>
+            <div class="result-big mono">
+              <span id="resProtein">158</span><span class="unit">g / day</span>
+            </div>
+            <div class="result-sub-grid">
+              <div>
+                <span class="mini-label">Target Calories</span>
+                <span class="mini-value mono" id="resCalories">2,450 kcal</span>
+              </div>
+              <div>
+                <span class="mini-label">Net Carb Cap</span>
+                <span class="mini-value mono" id="resCarbs">&lt; 25g / day</span>
+              </div>
+              <div>
+                <span class="mini-label">Per-Meal Protein</span>
+                <span class="mini-value mono" id="resPerMeal">54g+</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-combo">
+            <span class="combo-tag">Best Matching Daily Combo</span>
+            <div id="recommendedCombo" class="combo-list"></div>
+            <button type="button" class="btn btn-primary btn-block" id="addComboBtn">
+              Add Recommended Combo to Bag
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Weekly Meal Plans -->
+  <section class="section section-light" id="plans">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-tag">Weekly Subscriptions</span>
+        <h2 class="section-title">LOCK IN YOUR GAINS.<br />STOP COOKING DAILY.</h2>
+        <p class="section-desc">
+          Skip grocery runs and macro counting. Freshly cooked meat &amp; egg boxes delivered chilled on your schedule.
+          Pause or swap meals anytime.
+        </p>
+
+        <div class="billing-toggle">
+          <span class="toggle-text active" id="labelWeekly">Weekly Delivery</span>
+          <button type="button" class="switch-btn" id="billingSwitch" role="switch" aria-checked="false" aria-label="Toggle monthly savings">
+            <span class="switch-thumb"></span>
+          </button>
+          <span class="toggle-text" id="labelMonthly">Monthly Plan <span class="save-badge">SAVE 15%</span></span>
+        </div>
+      </div>
+
+      <div class="plans-grid">
+        <!-- Plan 1 -->
+        <article class="plan-card reveal">
+          <div class="plan-top">
+            <span class="plan-tag">Lean Cut</span>
+            <h3 class="plan-name">Shred Pack</h3>
+            <p class="plan-meals mono">5 Meals / Week</p>
+            <div class="plan-price">
+              <span class="currency">Rs.</span>
+              <span class="amount mono" data-weekly="8,250" data-monthly="7,010">8,250</span>
+              <span class="period">/ week</span>
+            </div>
+            <p class="plan-per mono" data-weekly-sub="Rs. 1,650 per protein box" data-monthly-sub="Rs. 1,402 per protein box">Rs. 1,650 per protein box</p>
+          </div>
+          <ul class="plan-features">
+            <li>46g&ndash;54g protein per meal</li>
+            <li>Chicken, Double-Meat Platter &amp; Egg Skillets</li>
+            <li>Under 6g net carbs per tray</li>
+            <li>Morning delivery across Colombo</li>
+            <li>Swap flavors every Sunday</li>
+          </ul>
+          <button type="button" class="btn btn-outline-dark btn-block add-plan-btn" data-plan-id="plan-shred">
+            Choose Shred Pack
+          </button>
+        </article>
+
+        <!-- Plan 2 (Featured) -->
+        <article class="plan-card featured reveal">
+          <div class="popular-ribbon">MOST POPULAR</div>
+          <div class="plan-top">
+            <span class="plan-tag amber">Muscle Gain</span>
+            <h3 class="plan-name">Gainz Pro</h3>
+            <p class="plan-meals mono">10 Meals / Week</p>
+            <div class="plan-price">
+              <span class="currency">Rs.</span>
+              <span class="amount mono" data-weekly="19,500" data-monthly="16,575">19,500</span>
+              <span class="period">/ week</span>
+            </div>
+            <p class="plan-per mono" data-weekly-sub="Rs. 1,950 per box &bull; Free delivery" data-monthly-sub="Rs. 1,657 per box &bull; Free delivery">Rs. 1,950 per box &bull; Free delivery</p>
+          </div>
+          <ul class="plan-features">
+            <li>52g&ndash;74g protein per meal</li>
+            <li>Includes Ribeye Steak &amp; Salmon boxes</li>
+            <li>Double free-range jammy egg add-on</li>
+            <li>FREE chilled doorstep delivery</li>
+            <li>Priority macro customization</li>
+          </ul>
+          <button type="button" class="btn btn-primary btn-block add-plan-btn" data-plan-id="plan-gainz">
+            Choose Gainz Pro
+          </button>
+        </article>
+
+        <!-- Plan 3 -->
+        <article class="plan-card reveal">
+          <div class="plan-top">
+            <span class="plan-tag">Heavy Training</span>
+            <h3 class="plan-name">Athlete Bulk</h3>
+            <p class="plan-meals mono">14 Meals / Week</p>
+            <div class="plan-price">
+              <span class="currency">Rs.</span>
+              <span class="amount mono" data-weekly="26,800" data-monthly="22,780">26,800</span>
+              <span class="period">/ week</span>
+            </div>
+            <p class="plan-per mono" data-weekly-sub="Rs. 1,914 per box &bull; Free delivery" data-monthly-sub="Rs. 1,627 per box &bull; Free delivery">Rs. 1,914 per box &bull; Free delivery</p>
+          </div>
+          <ul class="plan-features">
+            <li>2 full power meals every single day</li>
+            <li>Steak, Lamb Chops, Salmon &amp; Egg Skillets</li>
+            <li>750g&ndash;840g total weekly protein</li>
+            <li>FREE twice-weekly chilled drops</li>
+            <li>Free nutritionist macro check-in</li>
+          </ul>
+          <button type="button" class="btn btn-outline-dark btn-block add-plan-btn" data-plan-id="plan-athlete">
+            Choose Athlete Bulk
+          </button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="section section-dark process-section">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-tag amber">Simple Process</span>
+        <h2 class="section-title light">FROM OUR GRILL TO<br />YOUR FRIDGE IN HOURS.</h2>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card reveal">
+          <span class="step-num mono">01</span>
+          <h3>Pick Your Protein</h3>
+          <p>Select individual zero-carb plates or lock in a weekly plan matched to your exact calorie and protein target.</p>
+        </div>
+        <div class="step-card reveal">
+          <span class="step-num mono">02</span>
+          <h3>Seared Fresh Daily</h3>
+          <p>Our chefs sear prime cuts of beef, chicken, lamb, salmon, and farm eggs every morning &mdash; never frozen, never processed.</p>
+        </div>
+        <div class="step-card reveal">
+          <span class="step-num mono">03</span>
+          <h3>Heat in 2 Minutes</h3>
+          <p>Delivered chilled in leak-proof trays with exact macro labels printed on the lid. Reheat, eat, hit your goals.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Reviews -->
+  <section class="section section-stone" id="reviews">
+    <div class="container">
+      <div class="section-header split">
+        <div>
+          <span class="section-tag">Real Results</span>
+          <h2 class="section-title">LOVED BY LIFTERS,<br />FOUNDERS &amp; BUSY PROS.</h2>
+        </div>
+        <div class="rating-summary">
+          <div class="stars" aria-label="4.9 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <span class="mono"><strong>4.9 / 5.0</strong> from 430+ verified orders</span>
+        </div>
+      </div>
+
+      <div class="reviews-grid">
+        <article class="review-card reveal">
+          <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="review-quote">
+            &ldquo;Dropped 6.5 kg in 8 weeks without starving once. The Ribeye &amp; Jammy Eggs box actually tastes like a steakhouse meal, and skipping rice killed my 3PM office slump completely.&rdquo;
+          </p>
+          <div class="reviewer">
+            <div class="avatar">KP</div>
+            <div>
+              <strong>Kasun Perera</strong>
+              <span>Software Engineer &bull; Lost 6.5 kg</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card reveal">
+          <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="review-quote">
+            &ldquo;Hitting 150g of protein daily while training 5x a week used to mean cooking chicken every night. Gainz Pro saves me 6+ hours a week and the Garlic Salmon is seriously addictive.&rdquo;
+          </p>
+          <div class="reviewer">
+            <div class="avatar">DF</div>
+            <div>
+              <strong>Dilani Fernando</strong>
+              <span>CrossFit Coach &bull; Gainz Pro Plan</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card reveal">
+          <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="review-quote">
+            &ldquo;Finally a healthy food brand in Sri Lanka that understands high protein does not mean boiled chicken and brown rice. Pure meat, eggs, avocado, clean macros. Next level!&rdquo;
+          </p>
+          <div class="reviewer">
+            <div class="avatar">NJ</div>
+            <div>
+              <strong>Nuwan Jayawardena</strong>
+              <span>Business Owner &bull; Athlete Bulk</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Accordion -->
+  <section class="section section-light" id="faq">
+    <div class="container faq-layout">
+      <div class="faq-intro">
+        <span class="section-tag">Questions</span>
+        <h2 class="section-title">GOOD TO KNOW<br />BEFORE YOU ORDER.</h2>
+        <p class="section-desc">
+          Need custom spice levels, extra egg whites, or macro adjustments? Drop us a message anytime on WhatsApp.
+        </p>
+        <a href="#footer" class="btn btn-outline-dark">Chat on WhatsApp</a>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item open">
+          <button class="faq-trigger" type="button" aria-expanded="true">
+            <span>Do any of your meals contain rice, bread, noodles, or potatoes?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Never. Every single dish on the PRIMEGAIN menu is 100% free from rice, bread, flour, noodles, sugar, and starchy fillers. We pair generous portions of meat, fish, and eggs strictly with avocado, healthy cooking fats, and low-carb greens.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-trigger" type="button" aria-expanded="false">
+            <span>How long do the meals stay fresh in the fridge?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Every meal is cooked fresh each morning and sealed chilled. Stored at 2&ndash;4&deg;C, boxes stay fresh and delicious for up to 4 days. Simply reheat for 90&ndash;120 seconds (just pop out the cold avocado or soft egg half if you prefer it chilled).</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-trigger" type="button" aria-expanded="false">
+            <span>Are all your meats Halāl-certified and ethically sourced?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Yes. All beef, chicken, and lamb cuts are 100% Halāl-certified from vetted local and imported grass-fed suppliers, paired with farm-fresh free-range eggs and wild-caught salmon fillets.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-trigger" type="button" aria-expanded="false">
+            <span>Where do you deliver and what are the delivery times?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>We deliver chilled across Colombo 1&ndash;15, Rajagiriya, Battaramulla, Nawala, Nugegoda, Dehiwala, and Mount Lavinia. Morning drops run 7:00 AM &ndash; 10:30 AM and lunch drops run 11:30 AM &ndash; 1:30 PM. Orders over Rs. 5,500 qualify for free delivery.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-trigger" type="button" aria-expanded="false">
+            <span>Can I customize extra eggs or swap vegetables?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Absolutely! When placing your order in the bag drawer, just mention any swaps (extra boiled eggs, no mushrooms, light black pepper, extra green beans) in the kitchen note field before sending your order.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bold Final CTA Banner -->
+  <section class="cta-banner">
+    <div class="container cta-inner">
+      <div>
+        <span class="section-tag amber">Ready To Upgrade Your Plate?</span>
+        <h2 class="cta-title">EAT LIKE AN ATHLETE.<br />NO BATH. NO PAAN.</h2>
+      </div>
+      <div class="cta-actions">
+        <a href="#menu" class="btn btn-primary btn-lg">Order Your First Box</a>
+        <a href="#plans" class="btn btn-outline-light btn-lg">View Weekly Plans</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" id="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand light">
+          <span class="brand-mark">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 2L20 6.5V17.5L12 22L4 17.5V6.5L12 2Z" stroke="currentColor" stroke-width="2" />
+              <path d="M12 6.5L16.2 9V15L12 17.5L7.8 15V9L12 6.5Z" fill="currentColor" />
+            </svg>
+          </span>
+          <span class="brand-text">PRIME<span>GAIN</span></span>
+        </a>
+        <p>
+          High-protein, zero-carb meal prep built on real steaks, free-range eggs, wild fish, and whole greens. Freshly cooked every morning in Colombo.
+        </p>
+        <div class="footer-contact mono">
+          <span>WhatsApp: +94 77 000 0000</span>
+          <span>Kitchen: No. 48, Havelock Rd, Colombo 05</span>
+          <span>Hours: Mon&ndash;Sun &bull; 6:30 AM &ndash; 8:30 PM</span>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Menu &amp; Plans</h4>
+        <a href="#menu">Protein Menu</a>
+        <a href="#plans">Shred Pack (5 Meals)</a>
+        <a href="#plans">Gainz Pro (10 Meals)</a>
+        <a href="#plans">Athlete Bulk (14 Meals)</a>
+        <a href="#calculator">Macro Calculator</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Kitchen Info</h4>
+        <a href="#difference">Why Zero Carb</a>
+        <a href="#reviews">Customer Reviews</a>
+        <a href="#faq">Delivery Zones</a>
+        <a href="#faq">Halāl Sourcing</a>
+        <a href="#faq">Heating Guide</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Get Weekly Drops &amp; Offers</h4>
+        <p class="footer-sub">New seasonal cuts, high-protein macro guides, and 10% off your first box.</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" id="newsletterEmail" placeholder="Enter your email" required aria-label="Email address" />
+          <button type="submit" class="btn btn-primary btn-sm">Join</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>&copy; 2026 PRIMEGAIN Protein Kitchen. All rights reserved.</span>
+      <span>Built for clean gains &mdash; zero rice, zero bread.</span>
+    </div>
+  </footer>
+
+  <!-- Dish Detail Modal -->
+  <div class="modal-backdrop" id="dishModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card">
+      <button class="modal-close" id="modalCloseBtn" type="button" aria-label="Close dish details">&times;</button>
+      <div class="modal-media">
+        <img id="modalImg" src="" alt="" />
+        <span class="modal-badge" id="modalBadge"></span>
+      </div>
+      <div class="modal-body">
+        <span class="section-tag" id="modalCategory"></span>
+        <h3 id="modalTitle" class="modal-title"></h3>
+        <p id="modalDesc" class="modal-desc"></p>
+
+        <div class="modal-macros-grid" id="modalMacros"></div>
+
+        <div class="modal-ingredients">
+          <h4>Whole-Food Ingredients</h4>
+          <ul id="modalIngredients"></ul>
+        </div>
+
+        <div class="modal-footer">
+          <div class="modal-price mono" id="modalPrice"></div>
+          <button type="button" class="btn btn-primary" id="modalAddBtn">Add to Bag</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide-Over Cart / Order Drawer -->
+  <div class="drawer-backdrop" id="cartBackdrop" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Your order bag" aria-hidden="true">
+    <div class="drawer-header">
+      <div>
+        <h3>Your Protein Bag</h3>
+        <span class="mono drawer-sub" id="drawerItemCount">0 items selected</span>
+      </div>
+      <button class="modal-close" id="cartCloseBtn" type="button" aria-label="Close bag">&times;</button>
+    </div>
+
+    <div class="free-delivery-box">
+      <span id="deliveryMsg">Add <strong>Rs. 5,500</strong> for FREE chilled delivery</span>
+      <div class="progress-track">
+        <div class="progress-fill" id="deliveryProgress" style="width: 0%;"></div>
+      </div>
+    </div>
+
+    <div class="drawer-items" id="cartItems">
+      <div class="empty-cart">
+        <p>Your bag is empty.</p>
+        <span>Pick a steak, chicken, salmon, or egg box to start hitting your macros.</span>
+      </div>
+    </div>
+
+    <div class="drawer-footer">
+      <div class="order-notes-group">
+        <input type="text" id="customerName" placeholder="Your Name (e.g. Kasun)" aria-label="Your Name" />
+        <input type="text" id="customerAddress" placeholder="Delivery Area (e.g. Colombo 05)" aria-label="Delivery Area" />
+        <input type="text" id="kitchenNote" placeholder="Kitchen note (e.g. extra boiled egg, mild spice)" aria-label="Kitchen note" />
+      </div>
+
+      <div class="totals-row">
+        <span>Subtotal</span>
+        <span class="mono" id="cartSubtotal">Rs. 0</span>
+      </div>
+      <div class="totals-row">
+        <span>Chilled Delivery</span>
+        <span class="mono" id="cartDeliveryFee">Rs. 350</span>
+      </div>
+      <div class="totals-row grand-total">
+        <span>Total</span>
+        <span class="mono" id="cartTotal">Rs. 0</span>
+      </div>
+
+      <button type="button" class="btn btn-primary btn-block" id="whatsappOrderBtn">
+        Order via WhatsApp
+      </button>
+      <p class="drawer-hint">Instant confirmation &bull; Cash on Delivery or Bank Transfer</p>
+    </div>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
